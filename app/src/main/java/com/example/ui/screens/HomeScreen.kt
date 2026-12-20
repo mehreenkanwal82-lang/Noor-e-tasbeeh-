@@ -109,7 +109,7 @@ fun HomeScreen(
         label = "home_daily_progress"
     )
     val todayLabel = SimpleDateFormat("EEEE, d MMMM yyyy", Locale.getDefault()).format(Date())
-    val categories = listOf("Istighfar", "Tasbeeh", "Durood", "Zikr", "Asma-ul-Husna", "Custom")
+    val categories = listOf("Astaghfar", "Tasbeeh", "Durood", "Zikr", "Asma-ul-Husna", "Custom")
 
     Box(modifier = Modifier.fillMaxSize()) {
         IslamicPatternBackdrop(modifier = Modifier.fillMaxSize())
