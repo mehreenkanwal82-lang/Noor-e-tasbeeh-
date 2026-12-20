@@ -1,0 +1,6 @@
+{
+  "name": "Noor-e-Tasbeeh",
+  "description": "Offline-first digital Zikr and Tasbeeh counter with accurate Arabic recitations, Urdu meanings, 100,000 Zikr Challenge, daily progress tracking, custom Tasbeehat, Islamic reminders, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
