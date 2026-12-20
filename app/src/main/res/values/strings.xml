@@ -10,7 +10,7 @@
     <string name="nav_settings">Settings</string>
     <string name="start_tasbeeh">Start Tasbeeh</string>
     <string name="notification_channel_name">Daily Zikr Reminders</string>
-    <string name="notification_channel_desc">Gentle daily reminders for Fajr Zikr, Istighfar, Durood Sharif, and Evening Azkar.</string>
+    <string name="notification_channel_desc">Gentle daily reminders for Fajr Zikr, Astaghfar, Durood Sharif, and Evening Azkar.</string>
     <string name="cd_open_menu">Open navigation menu</string>
     <string name="cd_back">Navigate back</string>
     <string name="cd_counter_tap">Tap to count Zikr</string>
